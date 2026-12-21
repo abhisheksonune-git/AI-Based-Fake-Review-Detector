@@ -27,23 +27,24 @@ Review Guard is an AI-based web application that detects fake and genuine produc
 
 Project Screenshots
 
-1. Application Interface
+Project Screenshots
 
-"Application Interface" (screenshots/Screenshot%20(197).png)
+Application Interface
 
-2. Review Analysis
+"Application Interface" (./screenshots/Screenshot%20%28197%29.png)
 
-"Review Analysis" (screenshots/Screenshot%20(198).png)
+Review Analysis
 
-3. Prediction Result
+"Review Analysis" (./screenshots/Screenshot%20%28198%29.png)
 
-"Prediction Result" (screenshots/Screenshot%20(199).png)
+Prediction Result
 
-4. Detection Output
+"Prediction Result" (./screenshots/Screenshot%20%28199%29.png)
 
-"Detection Output" (screenshots/Screenshot%20(206).png)
+Detection Output
 
-5. Final Result
+"Detection Output" (./screenshots/Screenshot%20%28206%29.png)
 
-"Final Result" (screenshots/Screenshot%20(209).png)
+Final Result
 
+"Final Result" (./screenshots/Screenshot%20%28209%29.png)
