@@ -1,3 +1,4 @@
+
 AI Based Fake Review Detector – Review Guard
 
 Review Guard is a machine learning-based application built with Python and Streamlit to identify whether online product reviews are Genuine or Fake.
@@ -19,3 +20,30 @@ Key Features
 - Simple and user-friendly interface.
 - Text-based machine learning classification.
 - Displays prediction results instantly.
+=======
+Review Guard – AI Fake Review Detector
+
+Review Guard is an AI-based web application that detects fake and genuine product reviews using Machine Learning. It uses TF-IDF vectorization and Logistic Regression to analyze review text and predict its authenticity.
+
+Project Screenshots
+
+1. Application Interface
+
+"Application Interface" (Screenshots/Screenshot%20(197).png)
+
+2. Review Analysis
+
+"Review Analysis" (Screenshots/Screenshot%20(198).png)
+
+3. Prediction Result
+
+"Prediction Result" (Screenshots/Screenshot%20(199).png)
+
+4. Detection Output
+
+"Detection Output" (Screenshots/Screenshot%20(206).png)
+
+5. Final Result
+
+"Final Result" (Screenshots/Screenshot%20(209).png)
+
