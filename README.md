@@ -29,21 +29,21 @@ Project Screenshots
 
 1. Application Interface
 
-"Application Interface" (Screenshots/Screenshot%20(197).png)
+"Application Interface" (screenshots/Screenshot%20(197).png)
 
 2. Review Analysis
 
-"Review Analysis" (Screenshots/Screenshot%20(198).png)
+"Review Analysis" (screenshots/Screenshot%20(198).png)
 
 3. Prediction Result
 
-"Prediction Result" (Screenshots/Screenshot%20(199).png)
+"Prediction Result" (screenshots/Screenshot%20(199).png)
 
 4. Detection Output
 
-"Detection Output" (Screenshots/Screenshot%20(206).png)
+"Detection Output" (screenshots/Screenshot%20(206).png)
 
 5. Final Result
 
-"Final Result" (Screenshots/Screenshot%20(209).png)
+"Final Result" (screenshots/Screenshot%20(209).png)
 
