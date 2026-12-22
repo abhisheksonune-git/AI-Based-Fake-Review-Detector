@@ -33,3 +33,13 @@ It uses TF-IDF for text feature extraction and Logistic Regression for classific
 ![Detection Output](screenshots/Screenshot%20%28206%29.png)
 
 ![Final Result](screenshots/Screenshot%20%28209%29.png)
+
+# Main Focus
+
+- Detecting fake and misleading online reviews using AI.
+- Classifying reviews as Genuine or Fake.
+- Applying Natural Language Processing (NLP) techniques.
+- Analyzing review text and identifying suspicious patterns.
+- Providing quick and automated review predictions.
+- Helping users make more informed decisions based on review authenticity.
+
