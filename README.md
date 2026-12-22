@@ -1,5 +1,5 @@
 
-# AI Based Fake Review Detector – Review Guard
+# About Project 
 
 it is a machine learning-based application built with Python and Streamlit to identify whether online product reviews are Genuine or Fake.
 
